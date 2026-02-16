@@ -1,0 +1,8 @@
+{
+  "0": "benign",
+  "1": "scam",
+  "labels": [
+    "benign",
+    "scam"
+  ]
+}

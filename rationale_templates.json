@@ -1,0 +1,15 @@
+{
+  "high_scam_score": [
+    "Message contains suspicious keywords: {keywords}",
+    "Detected {risk_factors} risk factors including {top_risk}",
+    "Pattern matches known {scam_type} scam template"
+  ],
+  "medium_scam_score": [
+    "Some suspicious elements detected: {risk_factors}",
+    "Review recommended - contains {keywords}"
+  ],
+  "low_scam_score": [
+    "No significant risk factors detected",
+    "Message appears legitimate"
+  ]
+}

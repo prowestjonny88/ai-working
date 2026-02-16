@@ -1,0 +1,115 @@
+[
+  {
+    "name": "govt_aid_url_identity",
+    "description": "Government aid mention + URL + identity/bank/OTP request",
+    "conditions": {
+      "keywords": [
+        "bantuan",
+        "str",
+        "bsh",
+        "aid",
+        "lhdn",
+        "kwsp",
+        "epf"
+      ],
+      "has_url": true,
+      "sensitive_terms": [
+        "ic",
+        "identity",
+        "bank",
+        "account",
+        "otp",
+        "tac",
+        "password"
+      ]
+    },
+    "action": "force_warn",
+    "priority": "high"
+  },
+  {
+    "name": "ecommerce_refund_transfer",
+    "description": "E-commerce refund + transfer request",
+    "conditions": {
+      "keywords": [
+        "refund",
+        "shopee",
+        "lazada",
+        "parcel",
+        "package"
+      ],
+      "has_url": true,
+      "transfer_terms": [
+        "transfer",
+        "bayar",
+        "payment",
+        "bank in"
+      ]
+    },
+    "action": "force_warn",
+    "priority": "high"
+  },
+  {
+    "name": "customs_fee_money",
+    "description": "Customs fee + money request",
+    "conditions": {
+      "keywords": [
+        "customs",
+        "kastam",
+        "parcel",
+        "package",
+        "hold"
+      ],
+      "has_money": true,
+      "payment_terms": [
+        "pay",
+        "bayar",
+        "fee",
+        "charge"
+      ]
+    },
+    "action": "force_warn",
+    "priority": "high"
+  },
+  {
+    "name": "chinese_mule_account",
+    "description": "Chinese mule account recruiting keywords",
+    "conditions": {
+      "language": "zh",
+      "keywords": [
+        "\u517c\u804c",
+        "\u5237\u5355",
+        "\u4f63\u91d1",
+        "\u4ee3\u7406",
+        "\u8f7b\u677e\u8d5a",
+        "\u9ad8\u85aa",
+        "\u65e5\u7ed3"
+      ],
+      "has_money": true
+    },
+    "action": "force_warn",
+    "priority": "high"
+  },
+  {
+    "name": "investment_syariah_high_return",
+    "description": "Investment with syariah/halal + high return promise",
+    "conditions": {
+      "keywords": [
+        "syariah",
+        "halal",
+        "islamic",
+        "pelaburan",
+        "investment"
+      ],
+      "return_terms": [
+        "return",
+        "profit",
+        "keuntungan",
+        "%",
+        "percent"
+      ],
+      "urgency": true
+    },
+    "action": "force_warn",
+    "priority": "high"
+  }
+]

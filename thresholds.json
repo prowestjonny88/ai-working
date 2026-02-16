@@ -1,0 +1,20 @@
+{
+  "high_threshold": 0.47579278163732774,
+  "mid_threshold": 0.428440581622505,
+  "low_threshold": 0.0,
+  "routing_policy": {
+    "high": {
+      "action": "strong_warn_offline",
+      "min_score": 0.47579278163732774
+    },
+    "mid": {
+      "action": "suspicious_soft_warn",
+      "min_score": 0.428440581622505,
+      "max_score": 0.47579278163732774
+    },
+    "low": {
+      "action": "no_warn",
+      "max_score": 0.428440581622505
+    }
+  }
+}

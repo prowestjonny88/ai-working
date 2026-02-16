@@ -1,0 +1,63 @@
+{
+  "text_normalization": {
+    "remove_code_fences": true,
+    "remove_meta_lines": true,
+    "normalize_obfuscation": true,
+    "normalize_placeholders": true,
+    "add_cjk_spacing": true
+  },
+  "placeholders": {
+    "url": "<URL>",
+    "phone": "<PHONE>",
+    "email": "<EMAIL>",
+    "money": "<RM_AMOUNT>",
+    "date": "<DATE>",
+    "otp": "<OTP>",
+    "bank": "<BANK_NAME>"
+  },
+  "derived_features": {
+    "boolean": [
+      "has_url",
+      "has_phone",
+      "has_email",
+      "has_money",
+      "has_otp",
+      "has_han"
+    ],
+    "numeric": [
+      "digit_count",
+      "exclaim_count",
+      "urgency_kw_count"
+    ],
+    "url_risk": [
+      "url_is_shortener",
+      "url_has_ip",
+      "url_risky_tld"
+    ]
+  },
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 20000,
+    "min_df": 5,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "analyzer": "word"
+  },
+  "structured_features": {
+    "count": 8,
+    "names": [
+      "has_url",
+      "has_phone",
+      "has_money",
+      "has_otp",
+      "has_han",
+      "digit_count",
+      "exclaim_count",
+      "urgency_kw_count"
+    ],
+    "scaling": "standard"
+  }
+}
